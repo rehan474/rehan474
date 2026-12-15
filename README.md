@@ -20,6 +20,7 @@
 ### Flagships
 
 - **[RepoPulse](https://github.com/rehan474/repopulse)** — GitHub analytics dashboard: profile health, language charts and repo insights. [Live demo](https://rehan474.github.io/repopulse/)
+- **[SalesPulse](https://github.com/rehan474/salespulse)** — AI sales-agent dashboard: revenue & conversion charts, lead pipeline, transparent lead scoring and agent performance. [Live demo](https://rehan474.github.io/salespulse/)
 - **[LocalForge](https://github.com/rehan474/LocalForge)** — privacy-first developer & media utility suite running 100% client-side via WebAssembly.
 - **[LocaleProof](https://github.com/rehan474/localeproof)** — website quality checker with screenshot evidence and regression tracking.
 - **[Portfolio](https://github.com/rehan474/mdrehan_portfolio)** — my software engineering projects and frontend work.
