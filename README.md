@@ -1,14 +1,14 @@
 # Mohammad Rehan
 
-Full-stack web developer building fast, polished, bilingual web experiences — with a soft spot for pixel-perfect UI.
+Full-stack web developer building fast, polished web experiences and developer tools — with a soft spot for pixel-perfect UI.
 
-I work across product sites, client platforms, and developer tools, mainly with **TypeScript, Vue/Nuxt, and Next.js/React**. A recurring theme in my work is English–Arabic experiences done properly: RTL layouts, local SEO, and quality checks that catch what a quick visual pass misses.
+I work across product sites, client platforms, dashboards, and utilities, mainly with **TypeScript, Vue/Nuxt, and Next.js/React**. I care about performance, clean interfaces, and tools that visualise complex data clearly.
 
 ## Featured work
 
 - ⚡ **[LocalForge](https://github.com/rehan474/LocalForge)** — Privacy-first developer and media utility suite running 100% client-side via WebAssembly and Web Workers. Zero server uploads, offline-ready PWA. *Next.js · TypeScript · Tailwind CSS*
-- 🔎 **[LocaleProof](https://github.com/rehan474/localeproof)** — English–Arabic website quality checker with screenshot evidence, technical SEO checks, and regression tracking. *Vue · Nuxt · Node.js · PostgreSQL*
-- 🌍 **[Migrato Global](https://github.com/rehan474/migratoglobal)** — Bilingual website for a Saudi-based consultancy for Europe work permits and Schengen visas. *TypeScript · English/Arabic*
+- ◉ **[RepoPulse](https://github.com/rehan474/repopulse)** — Graphical GitHub analytics dashboard: profile health score, language charts, activity timeline, and per-repository insights from the GitHub API. *JavaScript · Data visualisation · GitHub API*
+- 🔎 **[LocaleProof](https://github.com/rehan474/localeproof)** — Website quality checker with screenshot evidence, technical SEO checks, and regression tracking. *Vue · Nuxt · Node.js · PostgreSQL*
 - 💼 **[Portfolio](https://github.com/rehan474/mdrehan_portfolio)** — My software engineering projects, frontend work, and technical experiments.
 
 ## Tech stack
@@ -20,7 +20,7 @@ I work across product sites, client platforms, and developer tools, mainly with 
 ## Currently
 
 - Building full-stack web applications and performance-optimised websites
-- Interested in SaaS products, open source, and startup ideas
+- Interested in SaaS products, developer tools, and open source
 - Learning advanced system design and cloud technologies
 
 ## Connect
