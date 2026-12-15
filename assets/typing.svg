@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="64" viewBox="0 0 900 64">
+<rect width="900" height="64" rx="14" fill="#05070f" stroke="rgba(34,211,238,0.35)"/>
+<g opacity="0"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.85;1" dur="3s" begin="0s" repeatCount="indefinite"/>
+<text x="450" y="42" text-anchor="middle" font-family="monospace" font-size="21" fill="#22d3ee">&gt; Building dashboards & dev tools<tspan fill="#a78bfa">▌<animate attributeName="opacity" values="1;0;1" dur="0.8s" repeatCount="indefinite"/></tspan></text></g><g opacity="0"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.85;1" dur="3s" begin="3s" repeatCount="indefinite"/>
+<text x="450" y="42" text-anchor="middle" font-family="monospace" font-size="21" fill="#22d3ee">&gt; TypeScript · Vue/Nuxt · Next.js<tspan fill="#a78bfa">▌<animate attributeName="opacity" values="1;0;1" dur="0.8s" repeatCount="indefinite"/></tspan></text></g><g opacity="0"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.85;1" dur="3s" begin="6s" repeatCount="indefinite"/>
+<text x="450" y="42" text-anchor="middle" font-family="monospace" font-size="21" fill="#22d3ee">&gt; Open to freelance & full-time roles<tspan fill="#a78bfa">▌<animate attributeName="opacity" values="1;0;1" dur="0.8s" repeatCount="indefinite"/></tspan></text></g></svg>
