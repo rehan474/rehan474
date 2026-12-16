@@ -7,7 +7,7 @@
 [![X](https://img.shields.io/badge/X-@Mohorehan-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/Mohorehan)
 [![Email](https://img.shields.io/badge/Email-mohorehan@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:mohorehan@gmail.com)
 
-![Typing](assets/typing.svg)
+![Typing](assets/typing-v2.svg)
 
 </div>
 
@@ -21,9 +21,9 @@
 
 [![SalesPulse](assets/card-salespulse.svg)](https://rehan474.github.io/salespulse/)
 
-[![UptimePulse](assets/card-uptimepulse.svg)](https://rehan474.github.io/uptimepulse/)
+[![UptimePulse](assets/card-uptimepulse-v2.svg)](https://rehan474.github.io/uptimepulse/)
 
-[![LocalForge](assets/card-localforge.svg)](https://local-forge-lake.vercel.app)
+[![LocalForge](assets/card-localforge-v2.svg)](https://local-forge-lake.vercel.app)
 
 ![Achievements](assets/achievements.svg)
 
