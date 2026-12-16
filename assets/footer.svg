@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="90" viewBox="0 0 900 90">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset="0.5" stop-color="#a78bfa"/><stop offset="1" stop-color="#34d399"/></linearGradient></defs>
+<path d="M0 55 Q 112 20 225 55 T 450 55 T 675 55 T 900 55" fill="none" stroke="url(#g)" stroke-width="3">
+<animate attributeName="d" values="M0 55 Q 112 20 225 55 T 450 55 T 675 55 T 900 55;M0 55 Q 112 90 225 55 T 450 55 T 675 55 T 900 55;M0 55 Q 112 20 225 55 T 450 55 T 675 55 T 900 55" dur="6s" repeatCount="indefinite"/></path>
+<text x="450" y="34" text-anchor="middle" font-family="monospace" font-size="16" fill="#94a3b8">building in public · one real commit at a time</text>
+</svg>

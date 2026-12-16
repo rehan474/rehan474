@@ -17,16 +17,20 @@
 
 ![Flagship projects](assets/projects.svg)
 
-### Flagships
+[![RepoPulse](assets/card-repopulse.svg)](https://rehan474.github.io/repopulse/)
 
-- **[RepoPulse](https://github.com/rehan474/repopulse)** — GitHub analytics dashboard: profile health, language charts and repo insights. [Live demo](https://rehan474.github.io/repopulse/)
-- **[SalesPulse](https://github.com/rehan474/salespulse)** — AI sales-agent dashboard: revenue & conversion charts, lead pipeline, transparent lead scoring and agent performance. [Live demo](https://rehan474.github.io/salespulse/)
-- **[LocalForge](https://github.com/rehan474/LocalForge)** — privacy-first developer & media utility suite running 100% client-side via WebAssembly.
-- **[LocaleProof](https://github.com/rehan474/localeproof)** — website quality checker with screenshot evidence and regression tracking.
-- **[Portfolio](https://github.com/rehan474/mdrehan_portfolio)** — my software engineering projects and frontend work.
+[![SalesPulse](assets/card-salespulse.svg)](https://rehan474.github.io/salespulse/)
+
+[![UptimePulse](assets/card-uptimepulse.svg)](https://rehan474.github.io/uptimepulse/)
+
+[![LocalForge](assets/card-localforge.svg)](https://local-forge-lake.vercel.app)
+
+![Achievements](assets/achievements.svg)
 
 <div align="center">
 
 ![Contribution snake](https://raw.githubusercontent.com/rehan474/rehan474/output/github-contribution-grid-snake-dark.svg)
 
 </div>
+
+![Footer](assets/footer.svg)
