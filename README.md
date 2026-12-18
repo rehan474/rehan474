@@ -7,7 +7,7 @@
 [![X](https://img.shields.io/badge/X-@Mohorehan-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/Mohorehan)
 [![Email](https://img.shields.io/badge/Email-mohorehan@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:mohorehan@gmail.com)
 
-![Typing](assets/typing-v2.svg)
+![Typing](assets/typing-v3.svg)
 
 </div>
 
