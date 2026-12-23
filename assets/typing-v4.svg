@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="64" viewBox="0 0 900 64">
+<rect width="900" height="64" rx="14" fill="#05070f" stroke="rgba(34,211,238,0.35)"/>
+<g opacity="0"><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.30;0.333;1" dur="7.5s" begin="0s" repeatCount="indefinite"/>
+<text x="450" y="42" text-anchor="middle" font-family="monospace" font-size="21" fill="#7dd3fc">&gt; Building dashboards &amp; dev tools<tspan fill="#a78bfa">&#9612;<animate attributeName="opacity" values="1;0;1" dur="0.8s" repeatCount="indefinite"/></tspan></text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.333;0.363;0.63;0.666;1" dur="7.5s" begin="0s" repeatCount="indefinite"/>
+<text x="450" y="42" text-anchor="middle" font-family="monospace" font-size="21" fill="#7dd3fc">&gt; TypeScript &#183; Vue/Nuxt &#183; Next.js<tspan fill="#a78bfa">&#9612;<animate attributeName="opacity" values="1;0;1" dur="0.8s" repeatCount="indefinite"/></tspan></text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.666;0.696;0.97;1" dur="7.5s" begin="0s" repeatCount="indefinite"/>
+<text x="450" y="42" text-anchor="middle" font-family="monospace" font-size="21" fill="#7dd3fc">&gt; Open to freelance &amp; full-time roles<tspan fill="#a78bfa">&#9612;<animate attributeName="opacity" values="1;0;1" dur="0.8s" repeatCount="indefinite"/></tspan></text></g>
+</svg>
