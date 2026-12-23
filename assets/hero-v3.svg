@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="340" viewBox="0 0 900 340">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#05070f"/><stop offset="1" stop-color="#0b1226"/></linearGradient>
+<linearGradient id="a" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs>
+<rect width="900" height="340" rx="18" fill="url(#g)" stroke="rgba(34,211,238,0.35)"/>
+<circle cx="790" cy="60" r="120" fill="#22d3ee" opacity="0.08"/><circle cx="120" cy="300" r="100" fill="#a78bfa" opacity="0.08"/>
+<text x="70" y="105" font-family="monospace" font-size="20" fill="#7dd3fc">&gt; hello, I am</text>
+<text x="68" y="170" font-family="Verdana,Arial,sans-serif" font-size="58" font-weight="bold" fill="#f8fafc">MOHAMMAD <tspan fill="url(#a)">REHAN</tspan></text>
+<text x="70" y="212" font-family="monospace" font-size="21" fill="#cbd5e1">FULL-STACK DEVELOPER &#183; SAUDI ARABIA</text>
+<text x="70" y="248" font-family="monospace" font-size="17" fill="#94a3b8">TypeScript &#183; Vue/Nuxt &#183; Next.js &#183; dashboards &amp; dev tools</text>
+<polyline points="70,292 250,292 285,262 320,316 355,292 830,292" fill="none" stroke="url(#a)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><animate attributeName="opacity" values="0.55;1;0.55" dur="2.4s" repeatCount="indefinite"/></polyline>
+</svg>

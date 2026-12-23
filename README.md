@@ -1,6 +1,6 @@
 <div align="center">
 
-![Mohammad Rehan — pixel hero](assets/hero.svg)
+![Mohammad Rehan — pixel hero](assets/hero-v3.svg)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-mdrehan474-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mdrehan474)
 [![Instagram](https://img.shields.io/badge/Instagram-@mo__hd__rehan-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/mo_hd_rehan)
