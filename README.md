@@ -15,7 +15,7 @@
 
 ![Stack](assets/stack.svg)
 
-![Flagship projects](assets/projects-v3.svg)
+![Flagship projects](assets/projects-v4.svg)
 
 [![RepoPulse](assets/card-repopulse.svg)](https://rehan474.github.io/repopulse/)
 
