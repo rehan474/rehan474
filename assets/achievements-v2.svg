@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="170" viewBox="0 0 900 170">
+<rect width="900" height="170" rx="18" fill="#05070f" stroke="rgba(167,139,250,0.5)"/>
+<text x="40" y="48" font-family="monospace" font-size="17" fill="#22d3ee">$ achievements --unlocked</text>
+<g><rect x="40" y="70" width="195" height="70" rx="14" fill="#0b1020" stroke="rgba(34,211,238,0.35)"/>
+<text x="137" y="102" text-anchor="middle" font-size="26">🧠</text>
+<text x="137" y="128" text-anchor="middle" font-family="Verdana" font-size="15" fill="#e2e8f0">Galaxy Brain</text></g><g><rect x="255" y="70" width="195" height="70" rx="14" fill="#0b1020" stroke="rgba(34,211,238,0.35)"/>
+<text x="352" y="102" text-anchor="middle" font-size="26">🎲</text>
+<text x="352" y="128" text-anchor="middle" font-family="Verdana" font-size="15" fill="#e2e8f0">YOLO</text></g><g><rect x="470" y="70" width="195" height="70" rx="14" fill="#0b1020" stroke="rgba(34,211,238,0.35)"/>
+<text x="567" y="102" text-anchor="middle" font-size="26">⚡</text>
+<text x="567" y="128" text-anchor="middle" font-family="Verdana" font-size="15" fill="#e2e8f0">Quickdraw</text></g><g><rect x="685" y="70" width="195" height="70" rx="14" fill="#0b1020" stroke="rgba(34,211,238,0.35)"/>
+<text x="782" y="102" text-anchor="middle" font-size="26">🦈</text>
+<text x="782" y="128" text-anchor="middle" font-family="Verdana" font-size="15" fill="#e2e8f0">Pull Shark ×2</text></g></svg>

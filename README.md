@@ -11,11 +11,11 @@
 
 </div>
 
-![About](assets/about.svg)
+![About](assets/about-v2.svg)
 
 ![Stack](assets/stack.svg)
 
-![Flagship projects](assets/projects.svg)
+![Flagship projects](assets/projects-v2.svg)
 
 [![RepoPulse](assets/card-repopulse.svg)](https://rehan474.github.io/repopulse/)
 
@@ -25,7 +25,7 @@
 
 [![LocalForge](assets/card-localforge-v2.svg)](https://local-forge-lake.vercel.app)
 
-![Achievements](assets/achievements.svg)
+![Achievements](assets/achievements-v2.svg)
 
 <div align="center">
 
