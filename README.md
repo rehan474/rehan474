@@ -17,6 +17,8 @@
 
 ![Flagship projects](assets/projects-v4.svg)
 
+[![Eventmere](assets/card-eventmere.svg)](https://eventmere.vercel.app)
+
 [![RepoPulse](assets/card-repopulse.svg)](https://rehan474.github.io/repopulse/)
 
 [![SalesPulse](assets/card-salespulse.svg)](https://rehan474.github.io/salespulse/)
