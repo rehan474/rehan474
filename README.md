@@ -1,31 +1,39 @@
 <div align="center">
 
-![Mohammad Rehan — pixel hero](assets/hero-v3.svg)
+![Mohammad Rehan](assets/hero-sunset.svg)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-mdrehan474-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mdrehan474)
-[![Instagram](https://img.shields.io/badge/Instagram-@mo__hd__rehan-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/mo_hd_rehan)
-[![X](https://img.shields.io/badge/X-@Mohorehan-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/Mohorehan)
-[![Email](https://img.shields.io/badge/Email-mohorehan@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:mohorehan@gmail.com)
-
-![Typing](assets/typing-v4.svg)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-mdrehan474-c97b4a?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mdrehan474)
+[![Instagram](https://img.shields.io/badge/Instagram-@mo__hd__rehan-8e2a4a?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/mo_hd_rehan)
+[![X](https://img.shields.io/badge/X-@Mohorehan-1c1410?style=flat-square&logo=x&logoColor=white)](https://x.com/Mohorehan)
+[![Email](https://img.shields.io/badge/Email-mohorehan@gmail.com-e3a76f?style=flat-square&logo=gmail&logoColor=white)](mailto:mohorehan@gmail.com)
 
 </div>
 
-![About](assets/about-v2.svg)
+[![Flagship studio](assets/flagships-sunset.svg)](https://eventmere.vercel.app)
 
-![Stack](assets/stack.svg)
+<div align="center">
 
-![Flagship projects](assets/projects-v4.svg)
+**[Eventmere](https://eventmere.vercel.app)** · **[RepoPulse](https://rehan474.github.io/repopulse/)** · **[SalesPulse](https://rehan474.github.io/salespulse/)** · **[UptimePulse](https://rehan474.github.io/uptimepulse/)** · **[LocalForge](https://local-forge-lake.vercel.app)**
 
-[![RepoPulse](assets/card-repopulse.svg)](https://rehan474.github.io/repopulse/)
+</div>
 
-[![SalesPulse](assets/card-salespulse.svg)](https://rehan474.github.io/salespulse/)
+![Live stats](assets/live-stats.svg)
 
-[![UptimePulse](assets/card-uptimepulse-v2.svg)](https://rehan474.github.io/uptimepulse/)
+![Now building](assets/now.svg)
 
-[![LocalForge](assets/card-localforge-v2.svg)](https://local-forge-lake.vercel.app)
+![Flagship health board](assets/health.svg)
 
-![Achievements](assets/achievements-v2.svg)
+![Contribution heatmap](assets/heatmap.svg)
+
+![Activity pulse](assets/pulse.svg)
+
+![Latest commits](assets/commits.svg)
+
+![Language orbit](assets/orbit.svg)
+
+![Stars growth](assets/stars.svg)
+
+![Proof and now building](assets/proof-sunset.svg)
 
 <div align="center">
 
@@ -33,4 +41,4 @@
 
 </div>
 
-![Footer](assets/footer.svg)
+![Footer](assets/footer-sunset.svg)
