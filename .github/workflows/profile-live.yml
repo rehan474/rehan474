@@ -1,4 +1,4 @@
-name: Update live profile
+name: Updatelive profile
 on:
   schedule:
     - cron: "17 5 * * *"
@@ -18,7 +18,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - run: |
           git config user.name "Mohammad Rehan"
-          git config user.email "mohorehan@gmail.com"
+          git config user.email "66692930+rehan474@users.noreply.github.com"
           git add assets data/history.json
           git diff --cached --quiet || git commit -m "Update live profile stats"
           git push
