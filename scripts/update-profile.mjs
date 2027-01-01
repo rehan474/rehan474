@@ -6,7 +6,7 @@ const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');
 let u={followers:0,public_repos:0},repos=[],events=[];
 try{u=await get(`https://api.github.com/users/${user}`);repos=await get(`https://api.github.com/users/${user}/repos?per_page=100&sort=updated`);events=await get(`https://api.github.com/users/${user}/events/public?per_page=30`);}catch(e){console.error('fallback',e.message)}
 const stars=repos.reduce((a,r)=>a+r.stargazers_count,0),forks=repos.reduce((a,r)=>a+r.forks_count,0);
-const flag=['eventmere','repopulse','salespulse','uptimepulse','LocalForge'];
+const flag=['eventmere','repopulse','salespulse','uptimepulse','LocalForge','tagback'];
 const demos={eventmere:'https://eventmere.vercel.app',repopulse:'https://rehan474.github.io/repopulse/',salespulse:'https://rehan474.github.io/salespulse/',uptimepulse:'https://rehan474.github.io/uptimepulse/',LocalForge:'https://local-forge-lake.vercel.app'};
 async function status(name){let ci='—',demo='—';try{const r=await get(`https://api.github.com/repos/${user}/${name}/actions/runs?per_page=1`);ci=r.workflow_runs?.[0]?.conclusion||r.workflow_runs?.[0]?.status||'—'}catch{} try{const r=await fetch(demos[name],{method:'HEAD'});demo=r.ok?'live':'check'}catch{} return{ci,demo}}
 const rows=[]; for(const f of flag){const r=repos.find(x=>x.name.toLowerCase()===f.toLowerCase())||{};rows.push({f,...await status(f),stars:r.stargazers_count??0,updated:(r.updated_at||'').slice(0,10)})}
@@ -22,10 +22,10 @@ live+=stat(34,u.public_repos,'PUBLIC REPOS')+stat(200,u.followers,'FOLLOWERS')+s
 live+=`<path d="M34 215 H220 L245 190 L275 238 L305 205 H866" fill="none" stroke="url(#a)" stroke-width="3" stroke-linecap="round"><animate attributeName="stroke-dasharray" values="0 900;900 0" dur="4s" repeatCount="indefinite"/></path>`;
 topLang.forEach(([l,c],i)=>{const x=34+i*170;live+=`<text x="${x}" y="262" fill="#fff6ea" font-size="12" font-weight="700">${esc(l)} · ${c}</text><rect x="${x}" y="274" width="140" height="8" rx="4" fill="#ffffff" fill-opacity=".12"/><rect x="${x}" y="274" width="${140*c/max}" height="8" rx="4" fill="url(#a)"/>`});
 live+=`<text x="34" y="312" fill="#a99" font-size="11">Auto-generated daily from GitHub API — numbers move as work ships.</text></svg>`;
-let act=head(900,360,'FLAGSHIPS · LIVE STATUS');
+let act=head(900,412,'FLAGSHIPS · LIVE STATUS');
 rows.forEach((r,i)=>{const y=78+i*52;act+=`<rect x="34" y="${y-26}" width="832" height="42" rx="12" fill="url(#glass)" stroke="#fff" stroke-opacity=".1"/><circle cx="58" cy="${y-5}" r="6" fill="${r.demo==='live'?'#e3a76f':'#8e2a4a'}"><animate attributeName="opacity" values="1;.35;1" dur="2s" begin="${i*.3}s" repeatCount="indefinite"/></circle><text x="78" y="${y}" fill="#fff6ea" font-size="16" font-weight="800">${esc(r.f)}</text><text x="330" y="${y}" fill="#d8c8b8" font-size="12">demo ${esc(r.demo)} · CI ${esc(r.ci)} · stars ${r.stars}</text><text x="866" y="${y}" text-anchor="end" fill="#a99" font-size="11">${esc(r.updated)}</text>`});
 const latest=events.slice(0,3).map(e=>`${e.type.replace('Event','')} · ${e.repo?.name||''}`).join('   ');
-act+=`<text x="34" y="345" fill="#cbb" font-size="11">${esc(latest||'Latest activity will appear here')}</text></svg>`;
+act+=`<text x="34" y="397" fill="#cbb" font-size="11">${esc(latest||'Latest activity will appear here')}</text></svg>`;
 
 // --- Live components v2 ---
 let contrib=[];
@@ -50,19 +50,19 @@ let commits=[];
 for(const e of events){if(e.type==='PushEvent')for(const c of (e.payload?.commits||[]))commits.push({msg:c.message.split('\n')[0],repo:e.repo.name.replace(user+'/',''),d:e.created_at.slice(0,10)})}
 if(!commits.length&&repos[0]){try{const cs=await get(`https://api.github.com/repos/${user}/${repos[0].name}/commits?per_page=5`);commits=cs.map(c=>({msg:c.commit.message.split('\n')[0],repo:repos[0].name,d:c.commit.author.date.slice(0,10)}))}catch{}}
 let feed=head(900,330,'LATEST COMMITS · LIVE FEED');
-commits.slice(0,5).forEach((c,i)=>{const y=92+i*46;feed+=`<circle cx="52" cy="${y-5}" r="6" fill="#c97b4a"/><path d="M52 ${y+2} V${y+34}" stroke="#c25e7a" stroke-opacity=".5"/><text x="76" y="${y}" fill="#fff6ea" font-size="14" font-weight="700">${esc(c.msg.slice(0,72))}</text><text x="866" y="${y}" text-anchor="end" fill="#a99" font-size="11">${esc(c.repo)} · ${c.d}</text>`});
+commits.slice(0,5).forEach((c,i)=>{const y=92+i*46;feed+=`<circle cx="52" cy="${y-5}" r="6" fill="#c97b4a"/><path d="M52 ${y+2} V${y+34}" stroke="#c25e7a" stroke-opacity=".5"/><text x="76" y="${y}" fill="#fff6ea" font-size="14" font-weight="700">${esc(c.msg.slice(0,54)+(c.msg.length>54?'…':''))}</text><text x="866" y="${y}" text-anchor="end" fill="#a99" font-size="11">${esc(c.repo)} · ${c.d}</text>`});
 if(!commits.length)feed+=`<text x="40" y="120" fill="#d8c8b8" font-size="13">No public commits yet — feed fills automatically.</text>`;
 feed+=`</svg>`;
 // health board
 let health=head(900,360,'FLAGSHIP HEALTH BOARD');
-rows.forEach((r,i)=>{const x=34+i*170,score=(r.demo==='live'?50:0)+(r.ci==='success'?50:r.ci==='failure'?10:25);
-health+=`<rect x="${x}" y="76" width="152" height="210" rx="18" fill="url(#glass)" stroke="#fff" stroke-opacity=".1"/><circle cx="${x+76}" cy="140" r="42" fill="none" stroke="#ffffff22" stroke-width="10"/><circle cx="${x+76}" cy="140" r="42" fill="none" stroke="url(#a)" stroke-width="10" stroke-dasharray="${score*2.64} 264" transform="rotate(-90 ${x+76} 140)" stroke-linecap="round"/><text x="${x+76}" y="148" text-anchor="middle" fill="#fff6ea" font-size="22" font-weight="800">${score}</text><text x="${x+76}" y="212" text-anchor="middle" fill="#fff6ea" font-size="13" font-weight="800">${esc(r.f)}</text><text x="${x+76}" y="236" text-anchor="middle" fill="#d8c8b8" font-size="11">demo ${esc(r.demo)}</text><text x="${x+76}" y="256" text-anchor="middle" fill="#a99" font-size="11">CI ${esc(r.ci)} · stars ${r.stars}</text>`});
+rows.forEach((r,i)=>{const x=34+i*140,score=(r.demo==='live'?50:0)+(r.ci==='success'?50:r.ci==='failure'?10:25);
+health+=`<rect x="${x}" y="76" width="128" height="210" rx="18" fill="url(#glass)" stroke="#fff" stroke-opacity=".1"/><circle cx="${x+64}" cy="140" r="42" fill="none" stroke="#ffffff22" stroke-width="10"/><circle cx="${x+64}" cy="140" r="42" fill="none" stroke="url(#a)" stroke-width="10" stroke-dasharray="${score*2.64} 264" transform="rotate(-90 ${x+64} 140)" stroke-linecap="round"/><text x="${x+64}" y="148" text-anchor="middle" fill="#fff6ea" font-size="22" font-weight="800">${score}</text><text x="${x+64}" y="212" text-anchor="middle" fill="#fff6ea" font-size="13" font-weight="800">${esc(r.f)}</text><text x="${x+64}" y="236" text-anchor="middle" fill="#d8c8b8" font-size="11">demo ${esc(r.demo)}</text><text x="${x+64}" y="256" text-anchor="middle" fill="#a99" font-size="11">CI ${esc(r.ci)} · stars ${r.stars}</text>`});
 health+=`<text x="34" y="330" fill="#a99" font-size="11">Health = demo live + CI status, checked daily.</text></svg>`;
 // language orbit
 let orbit=head(900,340,'LANGUAGE ORBIT');
 orbit+=`<circle cx="450" cy="195" r="52" fill="url(#glass)" stroke="#e3a76f"/><text x="450" y="190" text-anchor="middle" fill="#fff6ea" font-size="20" font-weight="900">MR</text><text x="450" y="212" text-anchor="middle" fill="#d8c8b8" font-size="10">CORE STACK</text>`;
-topLang.forEach(([l,c],i)=>{const a=i/topLang.length*Math.PI*2-Math.PI/2+0.63,x=450+Math.cos(a)*300,y=195+Math.sin(a)*88,r=26+c*5;
-orbit+=`<ellipse cx="450" cy="195" rx="300" ry="88" fill="none" stroke="#c25e7a" stroke-opacity=".25" stroke-dasharray="4 6"/><circle cx="${x}" cy="${y}" r="${r}" fill="#2b0f1a" stroke="#c97b4a"><animate attributeName="r" values="${r};${r+3};${r}" dur="3s" begin="${i*.4}s" repeatCount="indefinite"/></circle><text x="${x}" y="${y+4}" text-anchor="middle" fill="#fff6ea" font-size="11" font-weight="800">${esc(l)}</text><text x="${x}" y="${y+r+16}" text-anchor="middle" fill="#a99" font-size="10">${c} repos</text>`});
+topLang.forEach(([l,c],i)=>{const a=i/topLang.length*Math.PI*2-Math.PI/2+0.63,x=450+Math.cos(a)*260,y=195+Math.sin(a)*88,r=26+c*5;
+orbit+=`<ellipse cx="450" cy="195" rx="260" ry="88" fill="none" stroke="#c25e7a" stroke-opacity=".25" stroke-dasharray="4 6"/><circle cx="${x}" cy="${y}" r="${r}" fill="#2b0f1a" stroke="#c97b4a"><animate attributeName="r" values="${r};${r+3};${r}" dur="3s" begin="${i*.4}s" repeatCount="indefinite"/></circle><text x="${x}" y="${y+4}" text-anchor="middle" fill="#fff6ea" font-size="11" font-weight="800">${esc(l)}</text><text x="${x}" y="${y+r+16}" text-anchor="middle" fill="#a99" font-size="10">${c} repos</text>`});
 orbit+=`</svg>`;
 // stars history sparkline
 mkdirSync('data',{recursive:true});
